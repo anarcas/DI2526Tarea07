@@ -132,9 +132,11 @@ public class NumComplejo {
         /////////////////////////////////////////////////
         //(Completa el código) //
         ////////////////////////////////////////////////////////////
+        // *** Antonio Naranjo Castillo DAM2526 DI06
         if (divisor == 0) {
             throw new ArithmeticException("Indeterminado");
         }
+        // ***
         ////////////////////////////////////////////////////////////
         result.setpReal(dividendoReal / divisor);
         result.setpImaginaria(dividendoImaginario / divisor);
